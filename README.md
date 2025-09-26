@@ -26,7 +26,7 @@ The Enhanced Autonomous Agent Phase 3+ is a comprehensive cybersecurity automati
 
 1. **Clone the repository:**
 ```bash
-git clone https://github.com/[your-username]/enhanced-autonomous-agent-phase3-plus.git
+git clone https://github.com/lycoriscyl/enhanced-autonomous-agent-phase3-plus
 cd enhanced-autonomous-agent-phase3-plus
 ```
 
